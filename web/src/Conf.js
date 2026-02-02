@@ -14,7 +14,7 @@
 
 export const DefaultApplication = "app-built-in";
 
-export const ServerUrl = "/casdoor-api";
+export const ServerUrl = process.env.REACT_APP_SERVER_URL || "/casdoor-api";
 
 export const CasvisorUrl = "";
 
