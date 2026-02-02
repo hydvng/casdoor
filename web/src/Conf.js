@@ -14,6 +14,8 @@
 
 export const DefaultApplication = "app-built-in";
 
+export const ServerUrl = "/casdoor-api";
+
 export const CasvisorUrl = "";
 
 export const ShowGithubCorner = false;

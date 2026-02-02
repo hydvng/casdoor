@@ -30,7 +30,7 @@ import {EmailMfaType, SmsMfaType, TotpMfaType} from "./auth/MfaSetupPage";
 
 const {Option} = Select;
 
-export const ServerUrl = "";
+export const ServerUrl = Conf.ServerUrl;
 
 export const StaticBaseUrl = "https://cdn.casbin.org";
 
